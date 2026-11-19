@@ -232,6 +232,8 @@ people_alumni:
 
 news:
   list:
+  - date: Nov, 2026
+    comments: We won the Distinguished Artifact Award at <strong>CCS'26</strong>!
   - date: Sep, 2026
     comments: A paper accepted in <strong>NeurIPS'26</strong>!
   - date: Jul, 2026
@@ -314,9 +316,12 @@ publications:
       booktitle: "35th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026)"
     - title: "Overloading Ad Blockers: Exploiting Filtering Logic for Selective Denial of Service"
       authors: Hyunjoon Lee, Suyoung Lee (co-leading author), Heiko Kiesel, and Sooel Son
-      published: false
+      published: true
       toptier_security: true
+      link: https://wsp-lab.github.io/papers/lee-overload-ccs26.pdf
+      code: https://github.com/WSP-LAB/Overload
       booktitle: "33th ACM Conference on Computer and Communications Security (CCS 2026)"
+      comments: <b>Distinguished artifact award</b>
     - title: "Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions"
       authors: Suyoung Lee, Seongho Keum, Changoo Lee, Dongwon Shin, Sanghyun Hong, Byoungyoung Lee, and Sooel Son
       published: true
