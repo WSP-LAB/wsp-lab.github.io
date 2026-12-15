@@ -232,6 +232,10 @@ people_alumni:
 
 news:
   list:
+  - date: Dec, 2026
+    comments: A paper accepted in <strong>USENIX Security'27</strong>!
+  - date: Dec, 2026
+    comments: A paper accepted in <strong>NDSS'27</strong>!
   - date: Nov, 2026
     comments: We won the Distinguished Artifact Award at <strong>CCS'26</strong>!
   - date: Sep, 2026
@@ -294,6 +298,18 @@ news:
     comments: Two papers accepted in <strong>WWW'22</strong>!
 
 publications:
+  - year: 2027
+    list:
+    - title: "Who Enforces CSP Correctly? Automated CSP Bug Discovery and Specification-Guided Validation"
+      authors: Changoo Lee, Yongbi Son (co-leading author), Sanghyun Hong, Sooel Son.
+      published: false
+      toptier_security: true
+      booktitle: "36th USENIX Security Symposium (USENIX Security 2027)"
+    - title: "Graphs Don't Stay Secret: Practical Subgraph Reconstruction Attacks on Defended Graph RAG"
+      authors: Minkyoo Song, Jaehan Kim, Myungchul Kang, Hanna Kim, Seungwon Shin, and Sooel Son
+      published: false
+      toptier_security: true
+      booktitle: "34th Network & Distributed System Security Symposium (NDSS 2027)"
   - year: 2026
     list:
     - title: "AdKnob: Ad Intensity Control and Labeling for LLM-Native Advertising"
