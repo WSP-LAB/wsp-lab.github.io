@@ -301,7 +301,7 @@ publications:
   - year: 2027
     list:
     - title: "Who Enforces CSP Correctly? Automated CSP Bug Discovery and Specification-Guided Validation"
-      authors: Changoo Lee, Yongbi Son (co-leading author), Sanghyun Hong, Sooel Son.
+      authors: Changoo Lee, Yongbi Son (co-leading author), Sanghyun Hong, and Sooel Son
       published: false
       toptier_security: true
       booktitle: "36th USENIX Security Symposium (USENIX Security 2027)"
